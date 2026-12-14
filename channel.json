@@ -1,11 +1,11 @@
 {
   "schema": "modycrew.desktop-downloads.v1",
   "channel": "preview",
-  "version": "0.2.181",
-  "sourceSha256": "c83030c4e74373366ddf7f91d4a0c37bc5dd5022e64f14c9201552be0a942816",
-  "windowsSha256": "2237dbd1d40bd5322e58b49982b217daab6efd9a5a23f0d03c4026838416812b",
-  "releaseTag": "preview-v0.2.181",
-  "releaseUrl": "https://github.com/Ming-gu1021/modycrew-downloads/releases/tag/preview-v0.2.181",
+  "version": "0.2.183",
+  "sourceSha256": "018c877fa869492c037c7018c6b835d4e9bf2a2bca0b25062dfe7106087457ff",
+  "windowsSha256": "73f68feb031a637ece8e2c9c2088b97768417e058146059321e1d4c77c3b23b7",
+  "releaseTag": "preview-v0.2.183",
+  "releaseUrl": "https://github.com/Ming-gu1021/modycrew-downloads/releases/tag/preview-v0.2.183",
   "verifiedOn": "2026-12-14",
   "signed": false,
   "notarized": false,
@@ -17,18 +17,18 @@
       "arch": "arm64",
       "files": [
         {
-          "file": "ModyCrew-0.2.181-darwin-arm64.dmg",
-          "bytes": 265306248,
-          "sha256": "a2a475f58c3f9bd94820c04b503ea1074b3fb9416eec557044a8c9da589c38e5",
+          "file": "ModyCrew-0.2.183-darwin-arm64.dmg",
+          "bytes": 265259237,
+          "sha256": "54d3163410365e76331b96652868b00e21904b5a62de94f143b116dbbbadcc65",
           "format": "dmg",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-darwin-arm64.dmg"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-darwin-arm64.dmg"
         },
         {
-          "file": "ModyCrew-0.2.181-darwin-arm64.zip",
-          "bytes": 257830793,
-          "sha256": "53966da62959b4bc75506154c444bfe892719f0ec05a7c0f2865850e7ec0d5c0",
+          "file": "ModyCrew-0.2.183-darwin-arm64.zip",
+          "bytes": 257873955,
+          "sha256": "2393b38c7da438b1ee762ebe70d1b3f649ad5843ce1074d34516f638f8afff36",
           "format": "zip",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-darwin-arm64.zip"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-darwin-arm64.zip"
         }
       ]
     },
@@ -38,18 +38,18 @@
       "arch": "x64",
       "files": [
         {
-          "file": "ModyCrew-0.2.181-darwin-x64.dmg",
-          "bytes": 269931670,
-          "sha256": "147a99291d4b3bf1cf3d8330c9bad0ecb41d684f832525ef1838ba9c488613b7",
+          "file": "ModyCrew-0.2.183-darwin-x64.dmg",
+          "bytes": 269923498,
+          "sha256": "3e70d692e143e9d342a5cf9322d7913455f646747f6faee374169ceeecc1f9b8",
           "format": "dmg",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-darwin-x64.dmg"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-darwin-x64.dmg"
         },
         {
-          "file": "ModyCrew-0.2.181-darwin-x64.zip",
-          "bytes": 262444196,
-          "sha256": "d9ca033395e7060c32990276e47c68790894d473af804f26be3776ef49e0f690",
+          "file": "ModyCrew-0.2.183-darwin-x64.zip",
+          "bytes": 262487450,
+          "sha256": "69dc864e59b73ae9caab63981901fea6c7a41a1b92de9cf3e00e55f7acca59c9",
           "format": "zip",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-darwin-x64.zip"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-darwin-x64.zip"
         }
       ]
     },
@@ -59,18 +59,18 @@
       "arch": "x64",
       "files": [
         {
-          "file": "ModyCrew-0.2.181-linux-x64.deb",
-          "bytes": 214661392,
-          "sha256": "5a6548cd2d8a7e9d11db45791a8aad496591ff8aa54fcb6289d225015ab7f34e",
+          "file": "ModyCrew-0.2.183-linux-x64.deb",
+          "bytes": 214687660,
+          "sha256": "bedb528ba8ebb86dae8c7b748c479693b0f72f2ab2398c8657f17a7db1924926",
           "format": "deb",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-linux-x64.deb"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-linux-x64.deb"
         },
         {
-          "file": "ModyCrew-0.2.181-linux-x64.AppImage",
-          "bytes": 274767539,
-          "sha256": "cd6c443777079b4dafeaf25aaae8be36c43df18f94b5e86a0c46d6e56bf85433",
+          "file": "ModyCrew-0.2.183-linux-x64.AppImage",
+          "bytes": 274808472,
+          "sha256": "3251e6a0ebaa1e9e150a01a8ea20bcd06102f847cf02d0657d26642fb24fba03",
           "format": "AppImage",
-          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.181/ModyCrew-0.2.181-linux-x64.AppImage"
+          "url": "https://github.com/Ming-gu1021/modycrew-downloads/releases/download/preview-v0.2.183/ModyCrew-0.2.183-linux-x64.AppImage"
         }
       ]
     }
